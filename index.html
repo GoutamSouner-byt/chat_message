@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 650px;
+            width: 100%;
+            background-color: rgb(65, 60, 60);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items:flex-start ;
+        }
+        input{
+            padding-top: 15px;
+            padding-bottom: 15px;
+            padding-left: 20px;
+            padding-right: 20px;
+            margin: 30px;
+            border-radius: 40px;
+            border: none;
+            outline: none;
+            width: 400px;
+        }
+        .ipcont{
+            width: 100%;
+            display: flex;
+            
+        
+            
+
+        }
+        button{
+            height: 40px;
+            border-radius: 40px;
+            margin-top: 35px;
+            margin-right: 20px;
+            outline: none;
+            border: none;
+           
+        }
+        form{
+            width: 100%;
+            display: flex;
+        }
+        .idcount{
+            width: 30px;
+            margin-left: 1px;
+            
+        }
+       
+       
+        
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <div class="messagechat"></div>
+       <div class="ipcont">
+        <form>
+             <input type="text" placeholder="Enter your here">
+             <input class="idcount" type = "number" placeholder="Enter id">
+        <button type="Submit">Send message</button>
+        </form>
+       </div>
+    </div>
+
+
+
+    <Script src="Script.js"></Script>
+</body>
+</html>
